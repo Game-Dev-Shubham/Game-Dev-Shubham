@@ -1,140 +1,245 @@
-Hey there! I'm Shubham Yadav 👋
+<div align="center">
 
-💻 Programmer | 🎮 Game Developer | ⚙️ Engine Developer
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,15:111B48,32:4C1D95,52:BE185D,73:EA580C,100:FBBF24&height=270&section=header&text=SHUBHAM%20YADAV&fontSize=56&fontColor=FFFFFF&fontAlignY=36&animation=twinkling&desc=GAME%20DEVELOPER%20%2F%2F%20PROGRAMMER%20%2F%2F%20ENGINE%20BUILDER&descSize=15&descAlignY=58&stroke=F0ABFC&strokeWidth=2"/>
 
-I'm a passionate developer interested in programming, game development, software engineering, and building tools from scratch.
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=19&duration=2200&pause=650&color=FDE68A&center=true&vCenter=true&width=760&lines=DESIGNING+INTERACTIVE+WORLDS;BUILDING+TOOLS+AND+GAMEPLAY+SYSTEMS;EXPLORING+3D+GRAPHICS+%26+ENGINE+ARCHITECTURE;CODE.+CREATE.+ITERATE.+REPEAT." alt="Animated developer tagline"/>
 
-I enjoy exploring how things work internally, solving logical problems, and turning ideas into functional applications and games.
+<br/>
 
-🔭 Currently working on game development and custom engine projects.
+<a href="#about"><img src="https://img.shields.io/badge/01_ABOUT-312E81?style=for-the-badge&logo=readme&logoColor=white"/></a>
+<a href="#tech-stack"><img src="https://img.shields.io/badge/02_TECH_STACK-6D28D9?style=for-the-badge&logo=codefactor&logoColor=white"/></a>
+<a href="#project-lab"><img src="https://img.shields.io/badge/03_PROJECTS-BE185D?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="#analytics"><img src="https://img.shields.io/badge/04_ANALYTICS-EA580C?style=for-the-badge&logo=githubactions&logoColor=white"/></a>
 
-🎮 Interested in 3D games, game mechanics, AI, and engine architecture.
+<br/><br/>
 
-💻 Experienced with Java, C++, JavaScript, and Python.
+<a href="https://github.com/Anup-Developer99"><img src="https://img.shields.io/badge/GITHUB-0B1020?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.instagram.com/Programmer_Anup/"><img src="https://img.shields.io/badge/INSTAGRAM-9D174D?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="mailto:anupyadav2457@gmail.com"><img src="https://img.shields.io/badge/CONTACT-F97316?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-🌱 Exploring advanced game development, 3D graphics, and software architecture.
+</div>
 
-🚀 Love building things from scratch.
+---
 
-🛠️ Programming Languages
+<a id="about"></a>
+## 🟣 ABOUT // THE DEVELOPER
 
-￼ 
+I'm **Shubham Yadav** — a programmer drawn to the engineering behind games, interactive software, and digital worlds.
 
-Java – Game logic, Android development, OOP, application development.
+I like moving between creative design and technical problem-solving: prototyping gameplay, experimenting with 3D environments, writing code, and investigating how systems work beneath the surface. Game development interests me not only as a way to make games, but also as a meeting point for mathematics, physics, graphics, animation, input systems, and software architecture.
 
-C++ – Programming fundamentals, logical problem solving, and game development.
+I learn by building. I take an idea, break it into smaller systems, test the pieces, debug what fails, and refine the result. My long-term direction is to develop stronger foundations in programming and graphics while creating useful tools and original interactive projects.
 
-Python – Automation, tools, application development, and graphics programming.
+<div align="center">
 
-JavaScript – Web applications, interactive tools, and game development.
+| <img src="https://img.shields.io/badge/FOCUS-7C3AED?style=flat-square"/> | <img src="https://img.shields.io/badge/APPROACH-DB2777?style=flat-square"/> | <img src="https://img.shields.io/badge/GOAL-EA580C?style=flat-square"/> |
+|:---:|:---:|:---:|
+| Game systems, 3D & tools | Build → Test → Debug → Improve | Understand technology deeply |
 
-HTML5 – Web structure and application interfaces.
+</div>
 
-CSS3 – Responsive layouts, UI design, and styling.
+<details>
+<summary><b>🧩 More about my developer mindset — expand</b></summary>
+<br/>
 
-🎮 Game Development
+- **Engineering curiosity:** I want to understand the systems behind the tools I use.
+- **Creative technology:** I enjoy combining code, visuals, interaction, and logic.
+- **Learning through projects:** I prefer practical experiments that expose real engineering problems.
+- **Quality mindset:** Readability, maintainability, performance, and thoughtful UX matter.
 
-￼ 
+</details>
 
-Unity 6 – 3D game development, character controllers, animations, Cinemachine, AI, and mobile optimization.
+---
 
-Unreal Engine 5 – Blueprints, C++, animation systems, character movement, and root motion.
+<a id="tech-stack"></a>
+## 🌈 TECH STACK // COLOR SPECTRUM
 
-Godot 4 – 2D/3D game development and mobile optimization.
+<div align="center">
 
-Three.js – Browser-based 3D applications, editors, and object manipulation.
+### 💻 Languages
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,python,js,html,css&theme=dark" />
 
-Blender – 3D modeling, rigging, weight painting, and animation workflows.
+### 🎮 Engines & 3D
+<img src="https://skillicons.dev/icons?i=unity,unreal,godot,blender,threejs&theme=dark" />
 
-It's Magic Engine – Game development using Java scripting.
+### ⚙️ Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,nodejs,express,mongodb,firebase,linux&theme=dark" />
 
-⚙️ Technologies & Frameworks
+</div>
 
-￼ 
+<details>
+<summary><b>🔍 Explore the areas I work with</b></summary>
+<br/>
 
-Node.js & Express.js – Backend development and REST APIs.
+| Area | Technologies / topics |
+|:--|:--|
+| Programming | C, C++, C#, Java, Python, JavaScript |
+| Game development | Unity, Unreal Engine, Godot |
+| 3D creation | Blender, Three.js, OpenGL experiments |
+| Web & backend | HTML, CSS, Node.js, Express.js |
+| Data & collaboration | MongoDB, Firebase, Git, GitHub |
+| Development environment | VS Code, Visual Studio, Linux |
 
-MongoDB – Database and data management.
+</details>
 
-Firebase Realtime Database – Real-time multiplayer synchronization and chat systems.
+---
 
-Android Development – Java-based Android applications.
+## 🔥 GAME DEVELOPMENT // ENGINE ROOM
 
-Git & GitHub – Version control and project management.
+<div align="center">
+<img src="https://img.shields.io/badge/UNITY-8B5CF6?style=for-the-badge&logo=unity&logoColor=white"/>
+<img src="https://img.shields.io/badge/UNREAL_ENGINE-2563EB?style=for-the-badge&logo=unrealengine&logoColor=white"/>
+<img src="https://img.shields.io/badge/GODOT-0EA5E9?style=for-the-badge&logo=godotengine&logoColor=white"/>
+<img src="https://img.shields.io/badge/BLENDER-F97316?style=for-the-badge&logo=blender&logoColor=white"/>
+<img src="https://img.shields.io/badge/THREE.JS-DB2777?style=for-the-badge&logo=threedotjs&logoColor=white"/>
+</div>
 
-🚀 Projects & Experiments
+<table>
+<tr>
+<td width="50%" valign="top">
 
-🎮 Game Development & Engines
+### 🟪 UNITY
+- 2D / 3D gameplay prototypes
+- Character controllers
+- Animation and camera systems
+- Gameplay logic
+- Mobile optimization experiments
 
-TinyForge Mobile – An Android-focused game engine project with a scene editor, object manipulation, and custom scripting.
+</td>
+<td width="50%" valign="top">
 
-MiniForge3D – A Python-based 3D editor experiment using OpenGL.
+### 🟦 UNREAL ENGINE
+- Blueprint workflows
+- C++ gameplay foundations
+- Character movement
+- Animation systems
+- Interactive prototypes
 
-Three.js 3D Editor – A browser-based 3D editor inspired by professional game engine interfaces.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Unity 3D Projects – Character controllers, combat systems, camera systems, and gameplay mechanics.
+### 🟩 GODOT
+- 2D and 3D projects
+- Scene-based workflows
+- Gameplay scripting
+- Lightweight prototypes
 
-Unreal Engine Projects – Character movement, animation systems, Blueprints, and gameplay experiments.
+</td>
+<td width="50%" valign="top">
 
-💻 Software & Applications
+### 🟧 3D / CREATIVE TECH
+- Three.js browser experiences
+- OpenGL experiments
+- Blender modeling and rigging
+- Interactive editor concepts
 
-WriterX – A mobile code and text editor project.
+</td>
+</tr>
+</table>
 
-CodeJr – A programming-focused Android application.
+---
 
-Pi Study – An educational application with a custom interface.
+<a id="project-lab"></a>
+## 🚀 PROJECT LAB // OPEN THE BUILDS
 
-MiniTerm – A terminal and development-tool experiment.
+<div align="center">
+<img src="https://img.shields.io/badge/EXPERIMENTAL%20ZONE-7C3AED?style=for-the-badge&logo= rocket&logoColor=white"/>
+<img src="https://img.shields.io/badge/IDEAS%20INTO%20SYSTEMS-DB2777?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BUILD%20IN%20PROGRESS-EA580C?style=for-the-badge"/>
+</div>
 
-🌐 Web Development
+<details open>
+<summary><b>🎮 GAME & ENGINE EXPERIMENTS</b></summary>
+<br/>
 
-Interactive web applications.
+| Project | Direction |
+|:--|:--|
+| **TinyForge Mobile** | Android-focused game-engine concepts, scene editing and object manipulation |
+| **MiniForge3D** | Python and OpenGL-based 3D editor experiments |
+| **Three.js 3D Editor** | Browser-based 3D editing and object interaction |
+| **Unity Projects** | Character controllers, camera systems and gameplay mechanics |
+| **Unreal Projects** | Blueprints, C++ gameplay and animation experiments |
 
-Browser-based development tools.
+</details>
 
-3D experiences using Three.js.
+<details>
+<summary><b>💻 SOFTWARE & APPLICATIONS</b></summary>
+<br/>
 
-Real-time applications using Firebase.
+| Project | Direction |
+|:--|:--|
+| **WriterX** | Mobile code and text editing |
+| **CodeJr** | Programming-focused Android application |
+| **Pi Study** | Educational application interface |
+| **MiniTerm** | Terminal and developer-tool experiments |
 
-🧠 Areas of Interest
+</details>
 
-Game Engine Architecture
+---
 
-3D Graphics Programming
+## 🧠 CURRENT EXPLORATION // NEXT LEVEL
 
-Game Physics & Mathematics
+<div align="center">
 
-Artificial Intelligence in Games
+<img src="https://img.shields.io/badge/01_GAME_ENGINE_ARCHITECTURE-4C1D95?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/02_3D_GRAPHICS-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/03_GAME_PHYSICS-BE185D?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/04_AI_IN_GAMES-EA580C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/05_MULTIPLAYER-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/06_SOFTWARE_ARCHITECTURE-0F766E?style=for-the-badge"/>
 
-Multiplayer Game Systems
+</div>
 
-Character Controllers & Animation Systems
+---
 
-Android Application Development
+<a id="analytics"></a>
+## 📊 GITHUB ANALYTICS // LIVE PANELS
 
-Backend & Database Architecture
+<div align="center">
 
-Developer Tools and Code Editors
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=Anup-Developer99&show_icons=true&hide_border=true&bg_color=080816&title_color=F0ABFC&icon_color=FBBF24&text_color=E5E7EB&ring_color=F97316" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anup-Developer99&layout=compact&hide_border=true&bg_color=080816&title_color=F0ABFC&text_color=E5E7EB" />
 
-Logical Problem Solving
+<br/><br/>
 
-📊 GitHub Statistics
+<img width="82%" src="https://streak-stats.demolab.com?user=Anup-Developer99&hide_border=true&background=080816&ring=FBBF24&fire=F97316&currStreakLabel=F0ABFC&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF"/>
 
-￼ ￼ 
+<br/>
 
-￼ 
+<a href="https://github.com/Anup-Developer99?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-🏆 My Developer Mindset
+</div>
 
-I don't just want to use technology. I want to understand how it works and build my own solutions.
+---
 
-I believe in learning by building, experimenting, debugging, and continuously improving.
+## 💡 DEVELOPER PRINCIPLE
 
-🤝 Connect With Me
+<div align="center">
 
-GitHub: @YOUR_USERNAME
+### “Don't just use technology. Understand it. Experiment with it. Build with it.”
 
-**Thanks for visiting my profile!** 🚀 
+<sub>Curiosity → Fundamentals → Experiments → Projects → Improvement</sub>
 
-Keep Learning. Keep Building. Keep Creating. 
+</div>
 
+---
+
+<div align="center">
+
+## 🤝 CONNECT // LET'S BUILD
+
+<a href="https://github.com/Anup-Developer99"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.instagram.com/Programmer_Anup/"><img src="https://img.shields.io/badge/INSTAGRAM-DB2777?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="mailto:anupyadav2457@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA580C?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+
+<br/><br/>
+
+<sub>⚡ LEARN • BUILD • EXPERIMENT • IMPROVE ⚡</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FBBF24,20:EA580C,45:BE185D,70:4C1D95,100:050816&height=145&section=footer&animation=twinkling"/>
+
+</div>
