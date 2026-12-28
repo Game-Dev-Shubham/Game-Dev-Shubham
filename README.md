@@ -1,126 +1,140 @@
-<div align="center">
+Hey there! I'm Shubham Yadav 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080B16,45:101B35,100:00D9FF&text=ANUP%20YADAV&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=GAME%20DEVELOPER%20%E2%80%A2%20PROGRAMMER%20%E2%80%A2%20CYBERSECURITY%20ENTHUSIAST&descSize=13&descAlignY=58&animation=fadeIn" width="100%" alt="Anup Yadav — Game Developer"/>
+💻 Programmer | 🎮 Game Developer | ⚙️ Engine Developer
 
-<a href="https://github.com/Anup-Developer99"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+worlds+with+code.;Exploring+game+engines+and+systems.;Learning+Cybersecurity+%7C+Creating+with+Curiosity." alt="Typing introduction"/></a>
+I'm a passionate developer interested in programming, game development, software engineering, and building tools from scratch.
 
-<br/>
+I enjoy exploring how things work internally, solving logical problems, and turning ideas into functional applications and games.
 
-<a href="https://github.com/Anup-Developer99?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-00D9FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/></a>
-<a href="https://www.instagram.com/Programmer_Anup/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="mailto:anupyadav2457@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-6C63FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+🔭 Currently working on game development and custom engine projects.
 
-</div>
+🎮 Interested in 3D games, game mechanics, AI, and engine architecture.
 
----
+💻 Experienced with Java, C++, JavaScript, and Python.
 
-## 👾 About Me
+🌱 Exploring advanced game development, 3D graphics, and software architecture.
 
-I'm **Anup Yadav** — a programmer exploring the intersection of **game development, software engineering and cybersecurity**.
+🚀 Love building things from scratch.
 
-- 🎮 Interested in building interactive experiences and game systems.
-- 🕹️ Exploring **Unreal Engine** and **Unity**.
-- 💻 Working with **C, C++, C#, Python, JavaScript and Java**.
-- 🛡️ Learning cybersecurity concepts and secure software practices.
-- ⚙️ I enjoy understanding how systems work — then building things with them.
+🛠️ Programming Languages
 
----
+￼ 
 
-## 🧰 Tech Arsenal
+Java – Game logic, Android development, OOP, application development.
 
-<div align="center">
+C++ – Programming fundamentals, logical problem solving, and game development.
 
-### Languages
-<a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=c,cpp,cs,python,js,java" alt="C, C++, C sharp, Python, JavaScript and Java" /></a>
+Python – Automation, tools, application development, and graphics programming.
 
-### Game Development
-<a href="https://www.unrealengine.com/"><img src="https://skillicons.dev/icons?i=unreal" alt="Unreal Engine"/></a>
-<a href="https://unity.com/"><img src="https://skillicons.dev/icons?i=unity" alt="Unity"/></a>
+JavaScript – Web applications, interactive tools, and game development.
 
-### Development Tools
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,linux" alt="Git, GitHub, VS Code, Visual Studio and Linux"/>
+HTML5 – Web structure and application interfaces.
 
-</div>
+CSS3 – Responsive layouts, UI design, and styling.
 
----
+🎮 Game Development
 
-## 🎯 Current Focus
+￼ 
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Unity 6 – 3D game development, character controllers, animations, Cinemachine, AI, and mobile optimization.
 
-### 🎮 Game Development
-- Game mechanics and logic
-- Gameplay programming
-- Unreal Engine workflows
-- Unity development
+Unreal Engine 5 – Blueprints, C++, animation systems, character movement, and root motion.
 
-</td>
-<td width="50%" valign="top">
+Godot 4 – 2D/3D game development and mobile optimization.
 
-### 🛡️ Cybersecurity
-- Security fundamentals
-- Networking concepts
-- Secure coding practices
-- Ethical learning labs
+Three.js – Browser-based 3D applications, editors, and object manipulation.
 
-</td>
-</tr>
-</table>
+Blender – 3D modeling, rigging, weight painting, and animation workflows.
 
----
+It's Magic Engine – Game development using Java scripting.
 
-## 📊 GitHub Activity
+⚙️ Technologies & Frameworks
 
-<div align="center">
+￼ 
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Anup-Developer99&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=7C5CFF&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anup-Developer99&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=E6EDF3" alt="Most used languages"/>
+Node.js & Express.js – Backend development and REST APIs.
 
-<img width="95%" src="https://streak-stats.demolab.com?user=Anup-Developer99&hide_border=true&background=0D1117&ring=00D9FF&fire=7C5CFF&currStreakLabel=00D9FF&sideLabels=E6EDF3&dates=9AA4B2" alt="GitHub contribution streak"/>
+MongoDB – Database and data management.
 
-</div>
+Firebase Realtime Database – Real-time multiplayer synchronization and chat systems.
 
----
+Android Development – Java-based Android applications.
 
-## 🧩 Beyond the Code
+Git & GitHub – Version control and project management.
 
-<details>
-<summary><b>What I'm exploring</b></summary>
-<br/>
+🚀 Projects & Experiments
 
-- How game engines render and simulate virtual worlds.
-- How programming languages and computer systems work.
-- How to build software with security in mind.
-- How creative ideas become playable experiences.
+🎮 Game Development & Engines
 
-</details>
+TinyForge Mobile – An Android-focused game engine project with a scene editor, object manipulation, and custom scripting.
 
-<details>
-<summary><b>My development mindset</b></summary>
-<br/>
+MiniForge3D – A Python-based 3D editor experiment using OpenGL.
 
-**Learn → Experiment → Build → Debug → Improve**
+Three.js 3D Editor – A browser-based 3D editor inspired by professional game engine interfaces.
 
-I value curiosity, consistent practice and understanding the fundamentals.
+Unity 3D Projects – Character controllers, combat systems, camera systems, and gameplay mechanics.
 
-</details>
+Unreal Engine Projects – Character movement, animation systems, Blueprints, and gameplay experiments.
 
----
+💻 Software & Applications
 
-<div align="center">
+WriterX – A mobile code and text editor project.
 
-### 🤝 Let's Connect
+CodeJr – A programming-focused Android application.
 
-<a href="https://github.com/Anup-Developer99"><img src="https://img.shields.io/badge/GitHub-Anup--Developer99-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-<a href="https://www.instagram.com/Programmer_Anup/"><img src="https://img.shields.io/badge/Instagram-@Programmer__Anup-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="mailto:anupyadav2457@gmail.com"><img src="https://img.shields.io/badge/Email-anupyadav2457%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+Pi Study – An educational application with a custom interface.
 
-<br/><br/>
+MiniTerm – A terminal and development-tool experiment.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:080B16&height=100&section=footer" width="100%" alt="Footer"/>
+🌐 Web Development
 
-<sub>Crafted with curiosity and code · Keep building. 🚀</sub>
+Interactive web applications.
 
-</div>
+Browser-based development tools.
+
+3D experiences using Three.js.
+
+Real-time applications using Firebase.
+
+🧠 Areas of Interest
+
+Game Engine Architecture
+
+3D Graphics Programming
+
+Game Physics & Mathematics
+
+Artificial Intelligence in Games
+
+Multiplayer Game Systems
+
+Character Controllers & Animation Systems
+
+Android Application Development
+
+Backend & Database Architecture
+
+Developer Tools and Code Editors
+
+Logical Problem Solving
+
+📊 GitHub Statistics
+
+￼ ￼ 
+
+￼ 
+
+🏆 My Developer Mindset
+
+I don't just want to use technology. I want to understand how it works and build my own solutions.
+
+I believe in learning by building, experimenting, debugging, and continuously improving.
+
+🤝 Connect With Me
+
+GitHub: @YOUR_USERNAME
+
+**Thanks for visiting my profile!** 🚀 
+
+Keep Learning. Keep Building. Keep Creating. 
+
